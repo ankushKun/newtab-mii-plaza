@@ -25,7 +25,7 @@ Shows Chrome's own cached icon for a pinned site when the site itself can't be r
 **Host permissions (http://*/*, https://*/*)**
 
 ```
-When the user pins a site, the extension fetches that one page to read its title, theme colour and icon, then keeps them locally. Users can pin any address, so it needs access to http and https pages. It also reads https://ankush.one/announcement.json, the developer's public news file, at most every six hours. No cookies or user data are sent with either request.
+When the user pins a site, the extension fetches that one page to read its title, theme colour and icon, then keeps them locally. Users can pin any address, so it needs access to http and https pages. It also reads https://ankushkun.com/announcement.json, the developer's public news file, at most every six hours. No cookies or user data are sent with either request.
 ```
 
 ## Remote code
@@ -44,4 +44,4 @@ Certify all three:
 
 ## Privacy policy
 
-https://ankush.one/newtab-mii-plaza/privacy/
+https://ankushkun.com/newtab-mii-plaza/privacy/

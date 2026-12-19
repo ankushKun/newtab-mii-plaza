@@ -19,7 +19,7 @@ pnpm zip:sources    # Store zips + source archives (needed for AMO review)
 
 - [`store/listing.md`](./store/listing.md): summary, description, category, URLs and which graphic goes where.
 - [`store/cws-privacy.md`](./store/cws-privacy.md): single purpose, permission justifications, remote code and data usage for the Chrome Web Store privacy tab.
-- Privacy policy URL: `https://ankush.one/newtab-mii-plaza/privacy/`, built from `PRIVACY.md` by the Pages workflow.
+- Privacy policy URL: `https://ankushkun.com/newtab-mii-plaza/privacy/`, built from `PRIVACY.md` by the Pages workflow.
 
 "Mii", "Wii U" and "3DS" are Nintendo trademarks and the name uses "Mii". Reviewers may flag this, so be ready to rename (for example "New Tab Plaza") if either store asks.
 
@@ -35,7 +35,7 @@ pnpm zip:sources    # Store zips + source archives (needed for AMO review)
 
 - [ ] Pick **GNU Affero General Public License v3.0** as the license on AMO, and keep the GitHub repo public with each released version tagged. The AGPL requires that anyone who gets the extension can get its source. `homepage_url` and the GitHub link in Settings point there.
 - [ ] Review third-party binary assets in `public/ffl/` (`FFLResHigh.dat`, `body-m.glb`, `body-f.glb`) against store IP policies before publishing publicly.
-- [ ] Paste `https://ankush.one/newtab-mii-plaza/privacy/` into both CWS and AMO listings.
+- [ ] Paste `https://ankushkun.com/newtab-mii-plaza/privacy/` into both CWS and AMO listings.
 - [ ] Upload the versioned zips from the GitHub release for the tag (`-chrome.zip` to CWS; `-firefox.zip` and `-sources.zip` to AMO).
 - [ ] Capture clean `1280x800` screenshots in light and dark mode.
 - [ ] Load `.output/chrome-mv3` in Chrome (`chrome://extensions`) and measure live boot time, heap, and FPS in DevTools per `AGENTS.md`.

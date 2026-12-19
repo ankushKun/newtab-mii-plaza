@@ -58,7 +58,7 @@ jobs:
         run: |
           v="${GITHUB_REF_NAME#v}"
           cat > notes.md <<'NOTES'
-          Install from the [project page](https://ankush.one/newtab-mii-plaza/): download the zip for your browser, then load it from `chrome://extensions` (Developer mode, Load unpacked, the unzipped folder) or `about:debugging#/runtime/this-firefox` (Load Temporary Add-on). `-sources.zip` is the source archive for Firefox Add-ons review.
+          Install from the [project page](https://ankushkun.com/newtab-mii-plaza/): download the zip for your browser, then load it from `chrome://extensions` (Developer mode, Load unpacked, the unzipped folder) or `about:debugging#/runtime/this-firefox` (Load Temporary Add-on). `-sources.zip` is the source archive for Firefox Add-ons review.
           NOTES
           gh release create "$GITHUB_REF_NAME" --verify-tag --title "$GITHUB_REF_NAME" --notes-file notes.md --generate-notes \
             ".output/newtab-mii-plaza-$v-chrome.zip" \

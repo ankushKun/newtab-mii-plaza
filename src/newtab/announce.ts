@@ -1,11 +1,11 @@
-// Announcements from ankush.one: the newest one is said once by your Mii as a bubble, then never again. The site
-// publishes it at /announcement.json (src/content/announcements in the ankush.one repo); this asks at most every six
+// Announcements from ankushkun.com: the newest one is said once by your Mii as a bubble, then never again. The site
+// publishes it at /announcement.json (src/content/announcements in the ankushKun.github.io repo); this asks at most every six
 // hours, from whichever tab opens first, with no cookies and nothing about you. The announcement, its icon as a
 // small PNG and the ids already said stay in storage.local, so other tabs and offline tabs need no request.
 import { browser } from 'wxt/browser';
 
 /** Where announcements come from. Set WXT_ANNOUNCE_URL to try a local build of the site. */
-export const ANNOUNCE_URL: string = import.meta.env.WXT_ANNOUNCE_URL || 'https://ankush.one/announcement.json';
+export const ANNOUNCE_URL: string = import.meta.env.WXT_ANNOUNCE_URL || 'https://ankushkun.com/announcement.json';
 const ORIGIN = new URL(ANNOUNCE_URL).origin;
 /** The feed's version this reads. A newer one is ignored rather than misread. */
 const VERSION = 1;

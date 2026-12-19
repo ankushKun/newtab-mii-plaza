@@ -1,5 +1,5 @@
 // Support links shown in the bottom-left corner of the plaza and in the Settings sheet.
-// Brand marks and colors match ankush.one (Simple Icons paths).
+// Brand marks and colors match ankushkun.com (Simple Icons paths).
 
 export interface SupportLink {
   label: string;
