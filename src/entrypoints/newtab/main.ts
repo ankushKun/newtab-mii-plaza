@@ -212,7 +212,7 @@ const idle = (fn: () => void) => ('requestIdleCallback' in window ? requestIdleC
 /** The announcement this tab's Mii is about to say or has said, and what to do once it is said. */
 let announcing: { post: PlazaPost; said(): void } | null = null;
 
-/** Your Mii says the newest announcement from ankush.one, once across every tab (announce.ts). */
+/** Your Mii says the newest announcement from ankushkun.com, once across every tab (announce.ts). */
 async function announce(activePlaza: Plaza) {
   const { dueAnnouncement, markSeen, onSeen } = await import('@/newtab/announce');
   const one = await dueAnnouncement().catch(() => null);

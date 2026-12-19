@@ -31,8 +31,8 @@ Everything else
 
 Open Settings with the gear in the bottom right corner, or press ?.
 
-Privacy policy: https://ankush.one/newtab-mii-plaza/privacy/
-Support: https://ankush.one/newtab-mii-plaza/support/
+Privacy policy: https://ankushkun.com/newtab-mii-plaza/privacy/
+Support: https://ankushkun.com/newtab-mii-plaza/support/
 Source: https://github.com/ankushKun/newtab-mii-plaza
 
 New Tab Mii Plaza is a fan project, not affiliated with or endorsed by Nintendo. Mii, Wii U and Nintendo 3DS are trademarks of Nintendo.
@@ -42,9 +42,9 @@ New Tab Mii Plaza is a fan project, not affiliated with or endorsed by Nintendo.
 
 - **Category:** Chrome: Make Chrome Yours > Functionality & UI. Firefox: Appearance.
 - **Language:** English
-- **Homepage:** https://ankush.one/newtab-mii-plaza/
-- **Support:** https://ankush.one/newtab-mii-plaza/support/ and miiplaza@ankush.one
-- **Official URL (Chrome):** ankush.one, which is verified in Search Console.
+- **Homepage:** https://ankushkun.com/newtab-mii-plaza/
+- **Support:** https://ankushkun.com/newtab-mii-plaza/support/ and miiplaza@ankushkun.com
+- **Official URL (Chrome):** ankushkun.com, which is verified in Search Console.
 
 ## Graphics
 

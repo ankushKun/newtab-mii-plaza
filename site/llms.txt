@@ -4,10 +4,10 @@
 
 ## Pages
 
-- [Home and install](https://ankush.one/newtab-mii-plaza/): store and download links, install steps and common questions
-- [Support](https://ankush.one/newtab-mii-plaza/support/): controls, fixes for common problems and where to report bugs
-- [Privacy policy](https://ankush.one/newtab-mii-plaza/privacy/): what is stored and where
-- [Everything above in one file](https://ankush.one/newtab-mii-plaza/llms-full.txt)
+- [Home and install](https://ankushkun.com/newtab-mii-plaza/): store and download links, install steps and common questions
+- [Support](https://ankushkun.com/newtab-mii-plaza/support/): controls, fixes for common problems and where to report bugs
+- [Privacy policy](https://ankushkun.com/newtab-mii-plaza/privacy/): what is stored and where
+- [Everything above in one file](https://ankushkun.com/newtab-mii-plaza/llms-full.txt)
 
 ## What it does
 
@@ -26,11 +26,11 @@
 
 - No account, ads, analytics or tracking.
 - Pins and settings sync through the browser's own account (storage.sync). Miis and custom images stay on the device.
-- The only requests it makes are for a site's title and icon when it is pinned, and https://ankush.one/announcement.json at most every six hours, without cookies.
+- The only requests it makes are for a site's title and icon when it is pinned, and https://ankushkun.com/announcement.json at most every six hours, without cookies.
 
 ## Links
 
 - Source: https://github.com/ankushKun/newtab-mii-plaza
 - Releases: https://github.com/ankushKun/newtab-mii-plaza/releases
-- Support email: miiplaza@ankush.one
-- Author: https://ankush.one/
+- Support email: miiplaza@ankushkun.com
+- Author: https://ankushkun.com/

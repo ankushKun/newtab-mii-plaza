@@ -1,5 +1,5 @@
 // Builds the project page into .site/ for GitHub Pages (.github/workflows/pages.yml), served at
-// https://ankush.one/newtab-mii-plaza/. site/index.html is the home page, site/support.html becomes /support/, and
+// https://ankushkun.com/newtab-mii-plaza/. site/index.html is the home page, site/support.html becomes /support/, and
 // PRIVACY.md is rendered into site/privacy.html as /privacy/, so the stores' privacy link always matches the repo.
 // The questions on the home page are the one source for its FAQPage structured data and for llms-full.txt.
 // Each build also writes the latest version on each store and on GitHub into the Install section, and flags the GitHub
@@ -8,7 +8,7 @@ import { copyFile, cp, mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import { marked } from 'marked';
 
 const OUT = '.site';
-const HOME = 'https://ankush.one/newtab-mii-plaza/';
+const HOME = 'https://ankushkun.com/newtab-mii-plaza/';
 const CHROME_ID = 'iomoadjdgikohalaohjpabppalbomibk';
 const AMO_SLUG = 'newtab-mii-plaza';
 const REPO = 'ankushKun/newtab-mii-plaza';

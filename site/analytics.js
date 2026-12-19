@@ -1,6 +1,6 @@
-// Analytics for the project page: PostHog, in the same project as the rest of ankush.one and through the same
-// first-party proxy (p1.ankush.one), like 3dsDL and sh23ds. The page shares the ankush.one origin, so a visitor
-// keeps one id and one replay session across the sites, an opt-out made on ankush.one/privacy holds here too, and
+// Analytics for the project page: PostHog, in the same project as the rest of ankushkun.com and through the same
+// first-party proxy (p1.ankush.one), like 3dsDL and sh23ds. The page shares the ankushkun.com origin, so a visitor
+// keeps one id and one replay session across the sites, an opt-out made on ankushkun.com/privacy holds here too, and
 // the `site` property tells the events apart. Nothing loads on localhost or when the browser sends Global Privacy
 // Control; window.track() and window.trackError() are safe to call either way. The extension itself sends nothing.
 (function () {

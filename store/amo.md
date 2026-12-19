@@ -27,7 +27,7 @@ Third-party and binary files:
 
 Network:
 - When the user pins a site, the extension fetches that one page with credentials: 'omit' to read its title, theme colour and icon, and stores them in storage.local. This is why it asks for http and https host access.
-- At most every six hours it reads https://ankush.one/announcement.json, a public JSON file; its text is shown with textContent. No cookies or user data are sent.
+- At most every six hours it reads https://ankushkun.com/announcement.json, a public JSON file; its text is shown with textContent. No cookies or user data are sent.
 - No remote code, analytics or tracking. data_collection_permissions is set to none.
 ```
 
@@ -45,9 +45,9 @@ Network:
 - **Categories** (up to three): Appearance, Tabs and Bookmarks.
 - **Tags:** dark mode. None of the others describe it.
 - **Contributions URL:** https://ko-fi.com/ankushkun
-- **Support email:** miiplaza@ankush.one
-- **Support website:** https://ankush.one/newtab-mii-plaza/support/
-- **Homepage:** https://ankush.one/newtab-mii-plaza/
+- **Support email:** miiplaza@ankushkun.com
+- **Support website:** https://ankushkun.com/newtab-mii-plaza/support/
+- **Homepage:** https://ankushkun.com/newtab-mii-plaza/
 - **License:** GNU Affero General Public License v3.0 only.
 - **Privacy policy:** AMO takes the text, not a link. Paste the contents of `PRIVACY.md`.
 - **Screenshots:** the four in `screenshots/`. AMO takes them at 1280x800 as they are.
@@ -62,7 +62,7 @@ The first time you open a new tab after installing, Firefox asks whether to keep
 
 To add your own Miis, open Settings (the gear in the bottom right corner, or press ?), go to Miis and drop in pictures of Mii QR codes from a 3DS or Wii U.
 
-Found a bug? Report it on [GitHub](https://github.com/ankushKun/newtab-mii-plaza/issues) or email miiplaza@ankush.one.
+Found a bug? Report it on [GitHub](https://github.com/ankushKun/newtab-mii-plaza/issues) or email miiplaza@ankushkun.com.
 ```
 
 **Whiteboard** (only reviewers see it, and it carries over to every version): paste the notes to reviewer above, so each new version's reviewer has the build steps without you pasting them again.
