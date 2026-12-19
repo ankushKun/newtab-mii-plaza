@@ -1,5 +1,5 @@
 // Analytics for the project page: PostHog, in the same project as the rest of ankushkun.com and through the same
-// first-party proxy (p1.ankush.one), like 3dsDL and sh23ds. The page shares the ankushkun.com origin, so a visitor
+// first-party proxy (pog.ankushkun.com), like 3dsDL and sh23ds. The page shares the ankushkun.com origin, so a visitor
 // keeps one id and one replay session across the sites, an opt-out made on ankushkun.com/privacy holds here too, and
 // the `site` property tells the events apart. Nothing loads on localhost or when the browser sends Global Privacy
 // Control; window.track() and window.trackError() are safe to call either way. The extension itself sends nothing.
@@ -33,7 +33,7 @@
 
   function init() {
     window.posthog.init("phc_nBvIMuMmaqQkAXL36Bi6eyTRga0A04klevYFyZf4cfc", {
-      api_host: "https://p1.ankush.one",
+      api_host: "https://pog.ankushkun.com",
       ui_host: "https://eu.posthog.com",
       defaults: "2026-05-30",
       // localStorage + cookie, so return visits join up. Every visitor gets a person profile.
